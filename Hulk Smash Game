@@ -10,7 +10,7 @@ At first, the code was not reading the largest object and was going in a random 
 smallest or even the middle. So I implemented a Heapify() function that fixes the heap whenever the order is broken
 by swapping the number in the front whenever there is a bigger number after it.
 
-Portion of program Screenshot and full code below:
+Program full code below:
 
 package module5;
 public class HulkSmash {
