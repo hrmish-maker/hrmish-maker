@@ -9,3 +9,18 @@ So far, relevant CS classes taken include: Data Structures w/ Applications, Java
 I am eager to apply my skills within an internship position.
 
 Also, my commitment to the society has been a priority for me by giving back with 150 hours of volunteer work at my local library and thrift store among other areas where I helped prepare library activities, build shelving, restock books and support charity events. Those helped earn me the Cook County Sheriff’s Commitment award. 
+
+
+
+
+
+
+
+
+
+
+
+Hamza Mishal Resume Link:
+
+[Hamza Mishal Resume.pdf](https://github.com/user-attachments/files/35584859/Hamza.Mishal.Resume.pdf)
+
