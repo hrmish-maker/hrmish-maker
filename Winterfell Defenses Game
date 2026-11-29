@@ -10,7 +10,7 @@ weakness values, so I used the sumOfWallWeakness() function to check the Binary 
 if a node is between low and high, and add it to the list of wall values to put in the Binary Search 
 Tree.
 
-Program code below:
+Program full code below:
 
 package module6;
 
